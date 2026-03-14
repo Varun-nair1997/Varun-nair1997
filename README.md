@@ -1,16 +1,38 @@
-## Hi there 👋
+# Varun Nair
 
-<!--
-**Varun-nair1997/Varun-nair1997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+One math problem at a time.
 
-Here are some ideas to get you started:
+I work on problems at the intersection of scientific computing, numerical methods, and computational physics. My projects typically focus on building computational tools to analyze complex systems, often using Python and high-performance simulation frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Computational physics
+- Statistical mechanics
+- Numerical methods
+- Scientific computing
+- Machine learning for physical systems
+- Signal processing
+
+## Current Work
+
+- Structural change detection in molecular dynamics trajectories
+- Integration of statistical hypothesis testing with structural descriptors
+- Phase transition identification in atomistic simulations
+- Free energy calculations and thermodynamic analysis
+
+
+## Current Computational Stack
+```
+- Python
+- Tensorflow
+- Jupyter notebooks
+- Scientific computing libraries (Numpy, Scipy, scikit-learn etc.)
+- ASE
+- HPC workflows
+```
+
+## Contact
+
+GitHub:     https://github.com/Varun-nair1997
+
+LinkedIn:   https://www.linkedin.com/in/varun-nair314/
