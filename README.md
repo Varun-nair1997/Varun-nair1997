@@ -31,6 +31,14 @@ I work on problems at the intersection of scientific computing, numerical method
 - HPC workflows
 ```
 
+
+## Languages Usage
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Varun-nair1997&layout=compact)
+
+
+
+
 ## Contact
 
 GitHub:     https://github.com/Varun-nair1997
