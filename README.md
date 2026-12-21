@@ -15,10 +15,8 @@ I work on problems at the intersection of scientific computing, numerical method
 
 ## Current Work
 
-- Structural change detection in molecular dynamics trajectories
-- Integration of statistical hypothesis testing with structural descriptors
-- Phase transition identification in atomistic simulations
-- Free energy calculations and thermodynamic analysis
+- Genetic algorithms
+- ML methods in Material science
 
 
 ## Current Computational Stack
